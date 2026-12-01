@@ -1,0 +1,143 @@
+[
+ {
+  "host": "prashantisarees.com",
+  "url": "https://prashantisarees.com",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [
+   "seed: worldwide, international shipping, saud, usa"
+  ],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "leaclothingco.com",
+  "url": "https://leaclothingco.com",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [
+   "seed: worldwide, international shipping, international orders, aed"
+  ],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "sepoyandco.com",
+  "url": "https://sepoyandco.com",
+  "cf": true,
+  "cf_marker": "sdk.cashfree.com",
+  "intl": [
+   "seed: aed, saud, dubai, usa"
+  ],
+  "platform": "?",
+  "cheapest": [
+   1320.0,
+   "Sparkling Mineral Water 500ml"
+  ],
+  "product_url": "https://sepoyandco.com/products/sparkling-mineral-water-500ml",
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "digitechup.com",
+  "url": "https://digitechup.com",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "prehugged.com",
+  "url": "https://prehugged.com",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "bhunes.com",
+  "url": "https://bhunes.com",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [
+   "seed: worldwide, international orders, aed, usa"
+  ],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "kaahira.com",
+  "url": "https://kaahira.com",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [
+   "seed: usa"
+  ],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "grafito.in",
+  "url": "https://grafito.in",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [
+   "seed: worldwide, aed, usa"
+  ],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ },
+ {
+  "host": "vyntera.in",
+  "url": "https://vyntera.in",
+  "cf": true,
+  "cf_marker": "seeded from final_verified.json",
+  "intl": [],
+  "platform": "?",
+  "cheapest": null,
+  "product_url": null,
+  "status": "VERIFIED-CF",
+  "tested": null,
+  "date": "2026-11-21",
+  "note": "seeds se aaya \u2014 /add se re-scan karke cheapest milega"
+ }
+]

@@ -1,0 +1,7 @@
+# BotFather se token yaha daalo (https://t.me/BotFather -> /newbot)
+BOT_TOKEN=
+# Browser engine: webkit (default, kam memory) ya chromium
+BROWSER=webkit
+# Headless: 1 = invisible (default), 0 = VNC mein dekhna ho toh
+HEADLESS=1
+MAX_WORKERS=3
