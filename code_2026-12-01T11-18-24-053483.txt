@@ -1,0 +1,12 @@
+cfbot_vps.zip
+├── tg_cf_full.py          # Main bot (2200+ lines, all features)
+├── bin_db.json.gz         # 374k BIN database
+├── dcards.json            # 2 dummy cards
+├── queue.json             # 9 CF sites
+├── Dockerfile             # Railway deployment
+├── railway.json           # Railway config
+├── requirements.txt       # Python deps
+├── .botenv                # BOT_TOKEN template
+├── setup.sh               # VPS setup (optional)
+├── start-vps.sh           # VPS start (optional)
+└── README.md              # Full guide
